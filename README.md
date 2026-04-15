@@ -35,7 +35,7 @@ Designed to be clean, animated, and ready to ship.
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/landing-template.git
+git clone https://github.com/felipepichl/landing-template.git
 cd landing-template
 
 # Install dependencies
